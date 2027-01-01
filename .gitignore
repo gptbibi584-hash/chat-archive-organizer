@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+demo-*.json
+demo-output/
+private/
+exports/
+*.zip

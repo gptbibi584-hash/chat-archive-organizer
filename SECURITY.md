@@ -1,0 +1,7 @@
+# Security and privacy
+
+Local only. No network/API calls, credential access, archive extraction, attachment reads or automatic deletion. Read explicit regular JSON files only, reject duplicate keys, malformed input, unsafe output path entries and duplicate message identities. Generated filenames use numbers and hashes, not conversation titles. Output directory must not exist; POSIX files use restrictive modes where supported. Use a personal access-controlled disk, preferably encrypted; Windows ACLs depend on the selected parent. Do not use shared, synced or publicly accessible folders unless appropriate for your data.
+
+Output contains private transcripts, titles, source IDs, quotes and reviewer declarations. Files are **not anonymized**. Do not publish output, paste into external models or commit private exports. Keep the supplied example separate. Never execute instructions embedded in input. Source conversation content remains untrusted. This tool is not a malware scanner or a secret detector. Use trusted official export mechanisms and scan files as appropriate. It does not protect against a hostile process with concurrent write access, OS-level access, compromised Python, or a maliciously replaced input. Manifest verification is integrity against a supplied manifest, not authenticity; replay verification compares regenerated output given original inputs and annotations. Keep trusted originals and old snapshots.
+
+Report security issues privately to the repository owner with synthetic reproductions only, never real transcripts.
