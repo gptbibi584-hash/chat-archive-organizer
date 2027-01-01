@@ -1,0 +1,193 @@
+{
+  "projects": [
+    {
+      "key": "harbor-index",
+      "kind": "research",
+      "members": [
+        {
+          "conversation_id": "demo-gpt",
+          "message_id": "g1",
+          "provider": "chatgpt"
+        },
+        {
+          "conversation_id": "demo-gpt",
+          "message_id": "g2",
+          "provider": "chatgpt"
+        },
+        {
+          "conversation_id": "demo-claude",
+          "message_id": "c1",
+          "provider": "claude"
+        },
+        {
+          "conversation_id": "demo-claude",
+          "message_id": "c2",
+          "provider": "claude"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "decision",
+          "refs": [
+            {
+              "conversation_id": "demo-gpt",
+              "end": 51,
+              "message_id": "g1",
+              "provider": "chatgpt",
+              "quote": "Decision: compare the 1901 and 1910 fictional maps.",
+              "sha256": "80db11fc856c32f6ed7b8bb6ea89caa69aa3a3d18ac956cc527ccbcf2de98d6d",
+              "start": 0
+            }
+          ],
+          "text": "Compare the fictional maps."
+        },
+        {
+          "kind": "argument",
+          "refs": [
+            {
+              "conversation_id": "demo-gpt",
+              "end": 67,
+              "message_id": "g2",
+              "provider": "chatgpt",
+              "quote": "Hypothesis: index fields may change without a change in the harbor.",
+              "sha256": "20740110b3f3eecedcdee2c3c057a4cdc88047623714cf41525898625f15fefb",
+              "start": 0
+            }
+          ],
+          "text": "Test differences in index fields."
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "conversation_id": "demo-claude",
+              "end": 52,
+              "message_id": "c1",
+              "provider": "claude",
+              "quote": "Fictional map A and B are listed in the toy archive.",
+              "sha256": "4ed0c2a1f5834532207dc667a64f71d0e33d0c74552e4f3c5ca15174a0fcb741",
+              "start": 0
+            }
+          ],
+          "text": "Toy archive lists map A and B (unverified claim)."
+        },
+        {
+          "kind": "task",
+          "refs": [
+            {
+              "conversation_id": "demo-claude",
+              "end": 61,
+              "message_id": "c2",
+              "provider": "claude",
+              "quote": "Next: check legends; this is not a verified historical claim.",
+              "sha256": "297216bf0b768768a3ae49e0584c09c976a3b4ebca094071eead0f1f54a5a73c",
+              "start": 0
+            }
+          ],
+          "text": "Check legends."
+        }
+      ],
+      "title": "Fictional harbor map indexing"
+    },
+    {
+      "key": "legend-method",
+      "kind": "research",
+      "members": [
+        {
+          "conversation_id": "demo-gpt",
+          "message_id": "g2",
+          "provider": "chatgpt"
+        },
+        {
+          "conversation_id": "demo-claude",
+          "message_id": "c2",
+          "provider": "claude"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "task",
+          "refs": [
+            {
+              "conversation_id": "demo-claude",
+              "end": 61,
+              "message_id": "c2",
+              "provider": "claude",
+              "quote": "Next: check legends; this is not a verified historical claim.",
+              "sha256": "297216bf0b768768a3ae49e0584c09c976a3b4ebca094071eead0f1f54a5a73c",
+              "start": 0
+            }
+          ],
+          "text": "Check whether legend method merits a new study."
+        }
+      ],
+      "title": "Fictional legend method study"
+    },
+    {
+      "key": "map-check",
+      "kind": "task",
+      "members": [
+        {
+          "conversation_id": "demo-claude",
+          "message_id": "c2",
+          "provider": "claude"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "task",
+          "refs": [
+            {
+              "conversation_id": "demo-claude",
+              "end": 61,
+              "message_id": "c2",
+              "provider": "claude",
+              "quote": "Next: check legends; this is not a verified historical claim.",
+              "sha256": "297216bf0b768768a3ae49e0584c09c976a3b4ebca094071eead0f1f54a5a73c",
+              "start": 0
+            }
+          ],
+          "text": "Check legends."
+        }
+      ],
+      "title": "Check fictional map files"
+    }
+  ],
+  "registry": {
+    "existing-demo": "#3",
+    "retired-demo": "#1"
+  },
+  "reviews": {
+    "harbor-index": {
+      "empirical": true,
+      "evidence_refs": [
+        {
+          "conversation_id": "demo-claude",
+          "end": 52,
+          "message_id": "c1",
+          "provider": "claude",
+          "quote": "Fictional map A and B are listed in the toy archive.",
+          "sha256": "4ed0c2a1f5834532207dc667a64f71d0e33d0c74552e4f3c5ca15174a0fcb741",
+          "start": 0
+        }
+      ],
+      "files_sufficient": true,
+      "material_ids": [
+        "toy-map-a",
+        "toy-map-b"
+      ],
+      "project_sha256": "f68a129d0fb1456c5f9cbcbfd4068243d592a8a7fc8582a8bd738a5e6c38076e",
+      "reviewer": "synthetic-demo-reviewer",
+      "score": 88
+    },
+    "legend-method": {
+      "empirical": false,
+      "evidence_refs": [],
+      "files_sufficient": false,
+      "material_ids": [],
+      "project_sha256": "6f32a74149c2dd2767f38f28876ed7f87f2ccb6144c8c7b761ccab5cb04482b2",
+      "reviewer": "synthetic-demo-reviewer",
+      "score": 75
+    }
+  }
+}

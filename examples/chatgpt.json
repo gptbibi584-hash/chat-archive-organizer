@@ -1,0 +1,52 @@
+[
+  {
+    "current_node": "g2",
+    "id": "demo-gpt",
+    "mapping": {
+      "alt": {
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "This alternate branch is not imported."
+            ]
+          }
+        },
+        "parent": "g1"
+      },
+      "g1": {
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "parts": [
+              "Decision: compare the 1901 and 1910 fictional maps."
+            ]
+          }
+        },
+        "parent": "root"
+      },
+      "g2": {
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "parts": [
+              "Hypothesis: index fields may change without a change in the harbor."
+            ]
+          }
+        },
+        "parent": "g1"
+      },
+      "root": {
+        "message": null,
+        "parent": null
+      }
+    },
+    "title": "Harbor map indexing"
+  }
+]

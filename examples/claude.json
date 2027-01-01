@@ -1,0 +1,29 @@
+[
+  {
+    "chat_messages": [
+      {
+        "sender": "human",
+        "text": "Fictional map A and B are listed in the toy archive.",
+        "uuid": "c1"
+      },
+      {
+        "sender": "assistant",
+        "text": "Next: check legends; this is not a verified historical claim.",
+        "uuid": "c2"
+      }
+    ],
+    "name": "Map source follow-up",
+    "uuid": "demo-claude"
+  },
+  {
+    "chat_messages": [
+      {
+        "sender": "human",
+        "text": "Buy a fictional notebook.",
+        "uuid": "c1"
+      }
+    ],
+    "name": "Shopping example",
+    "uuid": "demo-unrelated"
+  }
+]
